@@ -1,0 +1,84 @@
+<form>
+  <label for="input-id">ID</label><br />
+  <input
+    class="input-simples"
+    id="input-id"
+    name="input-id"
+    placeholder="Digite o id"
+    type="text"
+    [(ngModel)]="curso.id"
+  />
+  <label for="input-nome">Titulo</label><br />
+  <input
+    class="input-simples"
+    id="input-nome"
+    name="input-nome"
+    placeholder="Digite o primeiro nome"
+    type="text"
+    [(ngModel)]="curso.titulo"
+  />
+  <label for="input-sobrenome">instrutor</label><br />
+  <input
+    class="input-simples"
+    id="input-email"
+    name="input-email"
+    placeholder="Email"
+    type="text"
+    [(ngModel)]="curso.instrutor"
+  />
+  <label for="input-telefone">Preço</label><br />
+  <input
+    class="input-simples"
+    id="input-telefone"
+    name="input-telefone"
+    type="tel"
+    [(ngModel)]="curso.preco"
+  />
+
+<label for="input-telefone">Duração</label><br />
+  <input
+    class="input-simples"
+    id="input-telefone"
+    name="input-telefone"
+    type="tel"
+    [(ngModel)]="curso.duracao_horas"
+  />
+
+  <label for="input-telefone">categoria</label><br />
+  <input
+    class="input-simples"
+    id="input-telefone"
+    name="input-telefone"
+    type="tel"
+    [(ngModel)]="curso.categoria"
+  />
+
+  <label for="input-telefone">Descrição</label><br />
+  <input
+    class="input-simples"
+    id="input-telefone"
+    name="input-telefone"
+    type="tel"
+    [(ngModel)]="curso.descricao_curta"
+  />
+
+  <label for="input-telefone">Avaliação</label><br />
+  <input
+    class="input-simples"
+    id="input-telefone"
+    name="input-telefone"
+    type="tel"
+    [(ngModel)]="curso.avaliacao_media"
+  />
+
+  <label for="input-telefone">Total de Alunos</label><br />
+  <input
+    class="input-simples"
+    id="input-telefone"
+    name="input-telefone"
+    type="tel"
+    [(ngModel)]="curso.total_alunos"
+  />
+
+  <button class="input-submeter" (click)="submeter()">Cadastrar</button>
+</form>

@@ -1,0 +1,37 @@
+.carrinho-container { max-width:900px; margin:40px auto; padding:20px }
+.carrinho-container h2 { text-align:center; margin-bottom:18px }
+.vazio { text-align:center; color:#666 }
+.itens { display:flex; flex-direction:column; gap:12px }
+.item { display:flex; justify-content:space-between; align-items:center; padding:12px; border:1px solid #e6e6e6; border-radius:6px; background:#fff }
+.meta { display:flex; flex-direction:column }
+.titulo { font-weight:bold }
+.preco { color:#007bff }
+.controles { display:flex; gap:8px; align-items:center }
+.controles button { padding:6px 10px; border-radius:6px; border:none; cursor:pointer }
+.controles .rem { background:#e3342f; color:#fff }
+.resumo { display:flex; justify-content:space-between; align-items:center; margin-top:12px }
+.acoes { display:flex; gap:10px; align-items:center }
+.acoes button { padding:8px 12px; border-radius:6px; border:none; cursor:pointer }
+.finalizar { background:#28a745; color:#fff }
+
+.checkout-footer {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 60px; /* leave space for the fixed footer */
+	background: rgba(44, 62, 80, 0.98);
+	color: #fff;
+	padding: 12px 20px;
+	box-shadow: 0 -4px 10px rgba(0,0,0,0.15);
+	z-index: 1100;
+}
+.checkout-content { max-width:900px; margin:0 auto; display:flex; justify-content:space-between; align-items:center }
+.checkout-actions button { margin-left:8px; padding:8px 12px; border-radius:6px; border:none; cursor:pointer }
+.checkout-actions .confirm { background:#1abc9c; color:#fff }
+
+.checkout-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(0,0,0,0.35);
+	z-index: 1000;
+}

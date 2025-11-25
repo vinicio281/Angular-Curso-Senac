@@ -1,0 +1,29 @@
+<div class="clientes-container">
+  <h2>Clientes</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Email</th>
+        <th>Ativo</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (cliente of listaClientes; track cliente.id){
+      <tr>
+        <td>{{ cliente.id }}</td>
+        <td>{{ cliente.nome }}</td>
+        <td>{{ cliente.email }}</td>
+        <td>{{ cliente.ativo ? 'Sim' : 'Não' }}</td>
+        <td>
+          <button (click)="toggleAtivo(cliente)">{{ cliente.ativo ? 'Desativar' : 'Ativar' }}</button>
+          <button (click)="deletar(cliente)" class="btn-deletar">Excluir</button>
+        </td>
+      </tr>
+      }
+    </tbody>
+  </table>
+</div>

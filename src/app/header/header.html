@@ -1,0 +1,31 @@
+<nav class="menu">
+  <ul>
+    <li *ngIf="isAdmin"><a routerLink="/cadastrar" routerLinkActive="active" (click)="closeAllDropdowns()">Cadastrar</a></li>
+    <li *ngIf="isAdmin"><a routerLink="/consultar" routerLinkActive="active" (click)="closeAllDropdowns()">Consultar</a></li>
+    <li *ngIf="isAdmin"><a routerLink="/excluir" routerLinkActive="active" (click)="closeAllDropdowns()">Excluir</a></li>
+    <li class="dropdown">
+      <button class="dropdown-toggle" (click)="toggleDropdown()">Conta ▼</button>
+      <ul class="dropdown-menu" *ngIf="mostrarDropdown">
+        <li><a routerLink="/login" routerLinkActive="active" (click)="fecharDropdown()">Login</a></li>
+        <li><a routerLink="/registro" routerLinkActive="active" (click)="fecharDropdown()">Cadastro</a></li>
+        <li *ngIf="isAdmin"><a routerLink="/clientes" routerLinkActive="active" (click)="fecharDropdown()">Clientes</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <button class="dropdown-toggle" (click)="toggleCatalogDropdown()">Home ▼</button>
+      <ul class="dropdown-menu" *ngIf="mostrarCatalogDropdown">
+        <li><a routerLink="/catalogo" routerLinkActive="active" (click)="fecharCatalogDropdown()">Catálogo</a></li>
+        <li *ngIf="isAdmin"><a routerLink="/listagem" routerLinkActive="active" (click)="fecharCatalogDropdown()">Listagem</a></li>
+      </ul>
+    </li>
+    <li>
+      <a routerLink="/carrinho" routerLinkActive="active" (click)="closeAllDropdowns()">
+        Carrinho
+        <span class="cart-badge" *ngIf="cartCount && cartCount > 0">{{ cartCount }}</span>
+      </a>
+    </li>
+    <li *ngIf="isLoggedIn">
+      <a (click)="sair()" style="cursor: pointer;">Sair</a>
+    </li>
+  </ul>
+</nav>

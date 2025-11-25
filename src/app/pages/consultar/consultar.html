@@ -1,0 +1,24 @@
+<div class="consulta-container">
+    <form (ngSubmit)="buscarCurso()">
+        <label for="input-id">Informe o ID do Curso:</label>
+        <input type="number" id="input-id" name="input-id" [(ngModel)]="idBusca" class="input-id" required />
+        <button type="submit" class="btn-buscar">Buscar</button>
+    </form>
+
+    <div *ngIf="cursoEncontrado" class="curso-dados">
+        <h2>Dados do Curso</h2>
+        <p><strong>ID:</strong> {{ cursoEncontrado.id }}</p>
+        <p><strong>Titulo:</strong> {{ cursoEncontrado.titulo }}</p>
+        <p><strong>Instrutor:</strong> {{ cursoEncontrado.instrutor }}</p>
+        <p><strong>Preço:</strong> {{ cursoEncontrado.preco }}</p>
+        <p><strong>Duração de Horas:</strong> {{ cursoEncontrado.duracao_horas }}</p>
+        <p><strong>Categoria:</strong> {{ cursoEncontrado.categoria }}</p>
+        <p><strong>Descrição:</strong> {{ cursoEncontrado.descricao_curta }}</p>
+        <p><strong>Avaliação:</strong> {{ cursoEncontrado.avaliacao_media }}</p>
+        <p><strong>Total de Alunos:</strong> {{ cursoEncontrado.total_alunos }}</p>
+    </div>
+
+    <div *ngIf="erroBusca" class="erro-busca">
+        {{ erroBusca }}
+    </div>
+</div>

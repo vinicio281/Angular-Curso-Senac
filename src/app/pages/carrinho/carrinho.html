@@ -1,0 +1,40 @@
+<div class="carrinho-container">
+  <h2>Carrinho</h2>
+  <div *ngIf="itens.length === 0" class="vazio">Seu carrinho está vazio.</div>
+
+  <div class="itens" *ngIf="itens.length > 0">
+    <div class="item" *ngFor="let item of itens">
+      <div class="meta">
+        <div class="titulo">{{ item.titulo }}</div>
+        <div class="preco">R$ {{ item.preco }}</div>
+      </div>
+      <div class="controles">
+        <button (click)="diminuir(item)">-</button>
+        <span class="qtd">{{ item.quantidade }}</span>
+        <button (click)="aumentar(item)">+</button>
+        <button class="rem" (click)="remover(item)">Remover</button>
+      </div>
+    </div>
+
+    <div class="resumo">
+      <div>Total: <strong>R$ {{ total() }}</strong></div>
+      <div class="acoes">
+        <button (click)="limpar()">Limpar</button>
+        <button class="finalizar" (click)="finalizar()">Finalizar Compra</button>
+      </div>
+    </div>
+  </div>
+  
+    <div *ngIf="mostrarConfirmacao">
+      <div class="checkout-overlay" (click)="cancelarConfirmacao()"></div>
+      <div class="checkout-footer">
+        <div class="checkout-content">
+          <div>Confirme sua compra — Total: <strong>R$ {{ total() }}</strong></div>
+          <div class="checkout-actions">
+            <button (click)="cancelarConfirmacao()">Cancelar</button>
+            <button class="confirm" (click)="confirmarCompra()">Confirmar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>

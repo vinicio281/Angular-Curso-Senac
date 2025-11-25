@@ -1,0 +1,99 @@
+/* Estilos do Contêiner e Tabela de Clientes Aprimorados */
+.clientes-container {
+  /* Alinhado com o .historico-container, mas mantive o max-width original */
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f9f9f9; /* Fundo levemente cinza */
+  border: 1px solid #ddd; /* Borda sutil */
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Sombra mais visível */
+}
+
+.clientes-container h2 {
+  /* Se você tiver um título dentro do container */
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th, td {
+  padding: 12px; /* Aumentado de 10px para 12px para consistência */
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+/* Centralizar o header da coluna de Ações */
+th:last-child {
+  text-align: center;
+}
+
+/* Ajuste específico para a coluna de Ações (última coluna) */
+td:last-child {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px; /* Espaçamento entre os botões */
+}
+
+thead tr {
+  /* Estilo de cabeçalho consistente */
+  background: #007bff;
+  color: #fff;
+  font-weight: bold;
+}
+
+tbody tr:hover {
+  /* Efeito hover consistente */
+  background: #f1f1f1;
+  transition: 0.2s;
+}
+
+/* Estilos de Botão */
+button {
+  padding: 8px 12px; /* Ligeiramente maior */
+  border-radius: 6px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  cursor: pointer; /* Adiciona o cursor de clique */
+  font-weight: 500;
+  transition: background 0.2s; /* Transição para o hover */
+}
+
+button:hover {
+  background: #0056b3; /* Cor um pouco mais escura no hover */
+  opacity: 1; /* Removi o opacity para usar uma cor mais escura */
+}
+
+.btn-deletar {
+  background: #dc3545;
+}
+
+.btn-deletar:hover {
+  background: #c82333;
+}
+
+/* Adicionando responsividade para telas menores */
+@media (max-width: 600px) {
+  .clientes-container {
+    padding: 12px;
+  }
+
+  th, td {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  button {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
